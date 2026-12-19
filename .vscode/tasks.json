@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start Flask API",
+			"type": "shell",
+			"command": "Set-Location backend; .venv\\Scripts\\python.exe run.py",
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
