@@ -8,7 +8,7 @@ from .extensions import db
 def create_app(config_object=Config):
     app = Flask(__name__)
     app.config.from_object(config_object)
-    CORS(app, resources={r"/api/*": {"origins": app.config["CORS_ORIGINS"]}})
+    CORS(app, resources={r"/api/*": {"origins": "*"}})                                
     db.init_app(app)
     JWTManager(app)
 
